@@ -10,5 +10,13 @@
     "repeats": 2,
     "noninferiority_margin": 0.1,
     "success_claim": "On test2 (40 new, harder cases, 2 repeats each, 7 policies), using a paired cluster bootstrap over cases (95% interval): (1) the lower bound of the adaptive minus fixed_full task-success difference is at least -0.10; (2) adaptive mean cost per request is below fixed_full; (3) adaptive mean latency is below fixed_full; (4) adaptive task-success is at least fixed_small's (point estimate); (5) adaptive mean latency is at most cascade_only's (point estimate). The result is reported whether or not it holds; test2 is not re-run to improve numbers. Confidence calibration (ECE and AUC) is reported on test2 without a pass/fail threshold."
+  },
+  "v3": {
+    "registered_on": "2026-12-10",
+    "note": "Registered before any `pub` run. `pubdev` (20 cases, from the GSM8K and SQuAD train files) was run for pipeline sanity only and led to the fixes logged in evals/results/superseded/NOTE.md.",
+    "split": "pub",
+    "cases": "50 GSM8K test problems + 50 SQuAD v1.1 dev questions (seed 0), one run each, policies adaptive, adaptive_x, fixed_small, fixed_full",
+    "noninferiority_margin": 0.1,
+    "success_claim": "On pub, with a paired cluster bootstrap over the 100 cases (95% interval): (1) the lower bound of adaptive minus fixed_full task success is at least -0.10; (2) adaptive mean cost per request is below fixed_full; (3) adaptive mean latency is below fixed_full; (4) adaptive task success is at least fixed_small's (point estimate); (5) adaptive_x confidence AUC is at least adaptive's (point estimate; hypothesis: an independent-family verifier improves discrimination). Reported whether or not it holds; `pub` is not re-run. Scoring: GSM8K final number exact; SQuAD accepts >= 80% of the gold answer's words. This slice is a sanity check outside the lesson domain, not a leaderboard comparison."
   }
 }
