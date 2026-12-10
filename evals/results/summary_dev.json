@@ -1,0 +1,224 @@
+{
+  "adaptive": {
+    "n": 40,
+    "success_rate": 0.95,
+    "groundedness": 0.85,
+    "route_accuracy": 1.0,
+    "error_rate": 0.0,
+    "latency_mean_ms": 1456.12,
+    "latency_p50_ms": 1149.85,
+    "latency_p95_ms": 4613.285,
+    "tokens_mean": 255.525,
+    "cost_mean_usd": 0.0003028525,
+    "cost_unknown": 0,
+    "model_calls_mean": 0.9,
+    "escalation_rate": 0.05,
+    "by_category": {
+      "rag": {
+        "n": 12,
+        "success": 1.0
+      },
+      "simple": {
+        "n": 8,
+        "success": 1.0
+      },
+      "synthesis": {
+        "n": 8,
+        "success": 0.875
+      },
+      "tool": {
+        "n": 8,
+        "success": 1.0
+      },
+      "unsupported": {
+        "n": 4,
+        "success": 0.75
+      }
+    }
+  },
+  "adaptive_no_escalation": {
+    "n": 40,
+    "success_rate": 0.95,
+    "groundedness": 0.75,
+    "route_accuracy": 1.0,
+    "error_rate": 0.0,
+    "latency_mean_ms": 2139.4225,
+    "latency_p50_ms": 1200.05,
+    "latency_p95_ms": 10681.73,
+    "tokens_mean": 229.375,
+    "cost_mean_usd": 0.0002360525,
+    "cost_unknown": 0,
+    "model_calls_mean": 0.85,
+    "escalation_rate": 0.0,
+    "by_category": {
+      "rag": {
+        "n": 12,
+        "success": 1.0
+      },
+      "simple": {
+        "n": 8,
+        "success": 1.0
+      },
+      "synthesis": {
+        "n": 8,
+        "success": 0.875
+      },
+      "tool": {
+        "n": 8,
+        "success": 1.0
+      },
+      "unsupported": {
+        "n": 4,
+        "success": 0.75
+      }
+    }
+  },
+  "adaptive_no_estimator": {
+    "n": 40,
+    "success_rate": 0.95,
+    "groundedness": 0.8,
+    "route_accuracy": 0.575,
+    "error_rate": 0.0,
+    "latency_mean_ms": 2292.2650000000003,
+    "latency_p50_ms": 1628.1999999999998,
+    "latency_p95_ms": 4687.725,
+    "tokens_mean": 538.9,
+    "cost_mean_usd": 0.0004735375,
+    "cost_unknown": 0,
+    "model_calls_mean": 1.35,
+    "escalation_rate": 0.35,
+    "by_category": {
+      "rag": {
+        "n": 12,
+        "success": 1.0
+      },
+      "simple": {
+        "n": 8,
+        "success": 0.875
+      },
+      "synthesis": {
+        "n": 8,
+        "success": 1.0
+      },
+      "tool": {
+        "n": 8,
+        "success": 1.0
+      },
+      "unsupported": {
+        "n": 4,
+        "success": 0.75
+      }
+    }
+  },
+  "cascade_only": {
+    "n": 40,
+    "success_rate": 0.925,
+    "groundedness": 0.75,
+    "route_accuracy": 0.575,
+    "error_rate": 0.0,
+    "latency_mean_ms": 2354.945,
+    "latency_p50_ms": 1784.9,
+    "latency_p95_ms": 4917.780000000001,
+    "tokens_mean": 523.275,
+    "cost_mean_usd": 0.00045645,
+    "cost_unknown": 0,
+    "model_calls_mean": 1.35,
+    "escalation_rate": 0.35,
+    "by_category": {
+      "rag": {
+        "n": 12,
+        "success": 1.0
+      },
+      "simple": {
+        "n": 8,
+        "success": 0.875
+      },
+      "synthesis": {
+        "n": 8,
+        "success": 0.875
+      },
+      "tool": {
+        "n": 8,
+        "success": 1.0
+      },
+      "unsupported": {
+        "n": 4,
+        "success": 0.75
+      }
+    }
+  },
+  "fixed_full": {
+    "n": 40,
+    "success_rate": 0.95,
+    "groundedness": 0.75,
+    "route_accuracy": 0.55,
+    "error_rate": 0.0,
+    "latency_mean_ms": 4588.8075,
+    "latency_p50_ms": 3924.35,
+    "latency_p95_ms": 11528.325,
+    "tokens_mean": 759.425,
+    "cost_mean_usd": 0.00210065,
+    "cost_unknown": 0,
+    "model_calls_mean": 2.0,
+    "escalation_rate": 0.0,
+    "by_category": {
+      "rag": {
+        "n": 12,
+        "success": 1.0
+      },
+      "simple": {
+        "n": 8,
+        "success": 0.875
+      },
+      "synthesis": {
+        "n": 8,
+        "success": 0.875
+      },
+      "tool": {
+        "n": 8,
+        "success": 1.0
+      },
+      "unsupported": {
+        "n": 4,
+        "success": 1.0
+      }
+    }
+  },
+  "fixed_small": {
+    "n": 40,
+    "success_rate": 0.875,
+    "groundedness": 0.8,
+    "route_accuracy": 0.55,
+    "error_rate": 0.0,
+    "latency_mean_ms": 1343.5825,
+    "latency_p50_ms": 1234.7,
+    "latency_p95_ms": 2350.94,
+    "tokens_mean": 383.15,
+    "cost_mean_usd": 5.747500000000001e-05,
+    "cost_unknown": 0,
+    "model_calls_mean": 1.0,
+    "escalation_rate": 0.0,
+    "by_category": {
+      "rag": {
+        "n": 12,
+        "success": 1.0
+      },
+      "simple": {
+        "n": 8,
+        "success": 0.875
+      },
+      "synthesis": {
+        "n": 8,
+        "success": 0.75
+      },
+      "tool": {
+        "n": 8,
+        "success": 1.0
+      },
+      "unsupported": {
+        "n": 4,
+        "success": 0.5
+      }
+    }
+  }
+}
