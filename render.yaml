@@ -1,0 +1,12 @@
+# Read-only demo: recorded traces and benchmark results, no API keys, nothing to spend.
+services:
+  - type: web
+    name: neuroroute
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: NEUROROUTE_READ_ONLY
+        value: "true"
+      - key: NEUROROUTE_DB_PATH
+        value: /app/data/demo/traces.sqlite3
