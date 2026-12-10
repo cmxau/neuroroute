@@ -1,21 +1,73 @@
 {
-  "version": 1,
+  "version": 2,
   "source": "tuned",
-  "fitted_on": "dev:238 rows",
+  "fitted_on": "dev+dev2:438 rows",
   "confidence_threshold": {
     "easy": 0.5,
     "moderate": 0.5,
     "high_risk": 0.8
   },
   "escalation_min_delta": 0.05,
-  "priors": [],
+  "priors": [
+    {
+      "tier": "fast",
+      "route": "RAG_ANSWER",
+      "complexity": "moderate",
+      "intent": null,
+      "success_rate": 0.95,
+      "mean_cost_usd": 0.0000485075,
+      "mean_latency_ms": 1626.375,
+      "n": 40
+    },
+    {
+      "tier": "fast",
+      "route": "ESCALATED_VERIFY",
+      "complexity": "moderate",
+      "intent": null,
+      "success_rate": 1.0,
+      "mean_cost_usd": 0.0012142125,
+      "mean_latency_ms": 3806.0125000000003,
+      "n": 8
+    },
+    {
+      "tier": "tool",
+      "route": "TOOL_ASSISTED",
+      "complexity": "moderate",
+      "intent": null,
+      "success_rate": 1.0,
+      "mean_cost_usd": 0.0,
+      "mean_latency_ms": 6.916666666666667,
+      "n": 6
+    },
+    {
+      "tier": "fast",
+      "route": "DIRECT_FAST",
+      "complexity": "simple",
+      "intent": null,
+      "success_rate": 1.0,
+      "mean_cost_usd": 0.00006214545454545455,
+      "mean_latency_ms": 1864.8954545454544,
+      "n": 22
+    },
+    {
+      "tier": "strong",
+      "route": "ESCALATED_VERIFY",
+      "complexity": "simple",
+      "intent": null,
+      "success_rate": 0.75,
+      "mean_cost_usd": 0.0035835,
+      "mean_latency_ms": 8656.4,
+      "n": 4
+    }
+  ],
   "calibration": {
     "method": "platt",
-    "cv_error": null,
-    "heldout_error": 0.0323,
+    "cv_error": 0.0341,
+    "heldout_auc": 0.47635612018552126,
+    "heldout_error": 0.0094,
     "params": [
-      2.6765,
-      0.6299
+      3.0285,
+      0.4929
     ]
   }
 }
