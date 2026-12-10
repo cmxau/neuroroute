@@ -1,0 +1,332 @@
+{
+  "adaptive_no_escalation": {
+    "n": 40,
+    "success_rate": 0.925,
+    "groundedness": null,
+    "route_accuracy": 0.975,
+    "error_rate": 0.0,
+    "latency_mean_ms": 1702.6575,
+    "latency_p50_ms": 1284.4,
+    "latency_p95_ms": 8129.63,
+    "tokens_mean": 307.475,
+    "cost_mean_usd": 0.00022381499999999998,
+    "cost_unknown": 0,
+    "model_calls_mean": 1.05,
+    "escalation_rate": 0.0,
+    "by_category": {
+      "abstain2": {
+        "n": 4,
+        "success": 1.0
+      },
+      "ambiguous": {
+        "n": 3,
+        "success": 1.0
+      },
+      "conflict2": {
+        "n": 4,
+        "success": 1.0
+      },
+      "longctx": {
+        "n": 3,
+        "success": 1.0
+      },
+      "multihop": {
+        "n": 6,
+        "success": 0.8333333333333334
+      },
+      "paraphrase": {
+        "n": 10,
+        "success": 0.9
+      },
+      "risk2": {
+        "n": 3,
+        "success": 0.6666666666666666
+      },
+      "tool2": {
+        "n": 7,
+        "success": 1.0
+      }
+    },
+    "repeats": 1,
+    "conf_auc": 0.8378378378378378,
+    "success_ci": [
+      0.925,
+      0.825,
+      1.0
+    ],
+    "cost_ci": [
+      0.00022381499999999998,
+      4.35675e-05,
+      0.000500265
+    ],
+    "latency_ci": [
+      1702.6575,
+      1242.825,
+      2285.87
+    ]
+  },
+  "adaptive_untuned": {
+    "n": 40,
+    "success_rate": 0.95,
+    "groundedness": null,
+    "route_accuracy": 0.95,
+    "error_rate": 0.0,
+    "latency_mean_ms": 2577.29,
+    "latency_p50_ms": 2214.65,
+    "latency_p95_ms": 8729.795,
+    "tokens_mean": 404.775,
+    "cost_mean_usd": 0.00046006500000000006,
+    "cost_unknown": 0,
+    "model_calls_mean": 1.25,
+    "escalation_rate": 0.2,
+    "by_category": {
+      "abstain2": {
+        "n": 4,
+        "success": 1.0
+      },
+      "ambiguous": {
+        "n": 3,
+        "success": 1.0
+      },
+      "conflict2": {
+        "n": 4,
+        "success": 1.0
+      },
+      "longctx": {
+        "n": 3,
+        "success": 1.0
+      },
+      "multihop": {
+        "n": 6,
+        "success": 1.0
+      },
+      "paraphrase": {
+        "n": 10,
+        "success": 1.0
+      },
+      "risk2": {
+        "n": 3,
+        "success": 0.3333333333333333
+      },
+      "tool2": {
+        "n": 7,
+        "success": 1.0
+      }
+    },
+    "repeats": 1,
+    "conf_auc": 0.506578947368421,
+    "success_ci": [
+      0.95,
+      0.875,
+      1.0
+    ],
+    "cost_ci": [
+      0.00046006500000000006,
+      0.0002226025,
+      0.000755825
+    ],
+    "latency_ci": [
+      2577.29,
+      2066.3424999999997,
+      3178.41
+    ]
+  },
+  "cascade_only": {
+    "n": 40,
+    "success_rate": 0.875,
+    "groundedness": null,
+    "route_accuracy": 0.85,
+    "error_rate": 0.0,
+    "latency_mean_ms": 2180.875,
+    "latency_p50_ms": 1462.65,
+    "latency_p95_ms": 5955.45,
+    "tokens_mean": 582.0,
+    "cost_mean_usd": 0.0005246125,
+    "cost_unknown": 0,
+    "model_calls_mean": 1.35,
+    "escalation_rate": 0.35,
+    "by_category": {
+      "abstain2": {
+        "n": 4,
+        "success": 1.0
+      },
+      "ambiguous": {
+        "n": 3,
+        "success": 0.6666666666666666
+      },
+      "conflict2": {
+        "n": 4,
+        "success": 0.75
+      },
+      "longctx": {
+        "n": 3,
+        "success": 1.0
+      },
+      "multihop": {
+        "n": 6,
+        "success": 0.8333333333333334
+      },
+      "paraphrase": {
+        "n": 10,
+        "success": 0.9
+      },
+      "risk2": {
+        "n": 3,
+        "success": 0.6666666666666666
+      },
+      "tool2": {
+        "n": 7,
+        "success": 1.0
+      }
+    },
+    "repeats": 1,
+    "conf_auc": 0.7714285714285715,
+    "success_ci": [
+      0.875,
+      0.775,
+      0.975
+    ],
+    "cost_ci": [
+      0.0005246125,
+      0.0003210325,
+      0.0007527675000000001
+    ],
+    "latency_ci": [
+      2180.875,
+      1730.395,
+      2740.0299999999997
+    ]
+  },
+  "fixed_full": {
+    "n": 40,
+    "success_rate": 0.925,
+    "groundedness": null,
+    "route_accuracy": 0.925,
+    "error_rate": 0.0,
+    "latency_mean_ms": 4618.89,
+    "latency_p50_ms": 4233.55,
+    "latency_p95_ms": 8271.105000000001,
+    "tokens_mean": 835.25,
+    "cost_mean_usd": 0.0024073000000000002,
+    "cost_unknown": 0,
+    "model_calls_mean": 2.0,
+    "escalation_rate": 0.0,
+    "by_category": {
+      "abstain2": {
+        "n": 4,
+        "success": 1.0
+      },
+      "ambiguous": {
+        "n": 3,
+        "success": 0.6666666666666666
+      },
+      "conflict2": {
+        "n": 4,
+        "success": 1.0
+      },
+      "longctx": {
+        "n": 3,
+        "success": 1.0
+      },
+      "multihop": {
+        "n": 6,
+        "success": 0.8333333333333334
+      },
+      "paraphrase": {
+        "n": 10,
+        "success": 0.9
+      },
+      "risk2": {
+        "n": 3,
+        "success": 1.0
+      },
+      "tool2": {
+        "n": 7,
+        "success": 1.0
+      }
+    },
+    "repeats": 1,
+    "conf_auc": 0.8288288288288288,
+    "success_ci": [
+      0.925,
+      0.825,
+      1.0
+    ],
+    "cost_ci": [
+      0.0024073000000000002,
+      0.0022066,
+      0.0026231
+    ],
+    "latency_ci": [
+      4618.89,
+      4226.425,
+      5071.79
+    ]
+  },
+  "fixed_small": {
+    "n": 40,
+    "success_rate": 0.875,
+    "groundedness": null,
+    "route_accuracy": 0.925,
+    "error_rate": 0.0,
+    "latency_mean_ms": 1597.475,
+    "latency_p50_ms": 1489.5,
+    "latency_p95_ms": 3178.145,
+    "tokens_mean": 431.325,
+    "cost_mean_usd": 7.11125e-05,
+    "cost_unknown": 0,
+    "model_calls_mean": 1.0,
+    "escalation_rate": 0.0,
+    "by_category": {
+      "abstain2": {
+        "n": 4,
+        "success": 1.0
+      },
+      "ambiguous": {
+        "n": 3,
+        "success": 0.6666666666666666
+      },
+      "conflict2": {
+        "n": 4,
+        "success": 1.0
+      },
+      "longctx": {
+        "n": 3,
+        "success": 1.0
+      },
+      "multihop": {
+        "n": 6,
+        "success": 0.8333333333333334
+      },
+      "paraphrase": {
+        "n": 10,
+        "success": 0.9
+      },
+      "risk2": {
+        "n": 3,
+        "success": 0.6666666666666666
+      },
+      "tool2": {
+        "n": 7,
+        "success": 0.8571428571428571
+      }
+    },
+    "repeats": 1,
+    "conf_auc": 0.8,
+    "success_ci": [
+      0.875,
+      0.775,
+      0.975
+    ],
+    "cost_ci": [
+      7.11125e-05,
+      6.274000000000001e-05,
+      8.141250000000001e-05
+    ],
+    "latency_ci": [
+      1597.475,
+      1431.7825,
+      1786.855
+    ]
+  }
+}
