@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "source": "tuned",
+  "fitted_on": "dev:238 rows",
+  "confidence_threshold": {
+    "easy": 0.5,
+    "moderate": 0.5,
+    "high_risk": 0.8
+  },
+  "escalation_min_delta": 0.05,
+  "priors": [],
+  "calibration": {
+    "method": "platt",
+    "cv_error": null,
+    "heldout_error": 0.0323,
+    "params": [
+      2.6765,
+      0.6299
+    ]
+  }
+}
