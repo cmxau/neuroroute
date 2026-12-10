@@ -2,5 +2,13 @@
   "dataset_version": "v1",
   "tolerance": 0.05,
   "registered_on": "2026-12-06",
-  "success_claim": "On the held-out test split: adaptive task-success is within `tolerance` (absolute) of fixed_full while using less mean cost and mean latency; adaptive task-success is above fixed_small; and adaptive mean latency is no worse than cascade_only at comparable success. Registered before any test-split run; do not change after."
+  "success_claim": "On the held-out test split: adaptive task-success is within `tolerance` (absolute) of fixed_full while using less mean cost and mean latency; adaptive task-success is above fixed_small; and adaptive mean latency is no worse than cascade_only at comparable success. Registered before any test-split run; do not change after.",
+  "v2": {
+    "registered_on": "2026-12-06",
+    "note": "Registered before any dev2 or test2 run. dataset v2 cases (dev2/test2) were authored after the v1 test split had been run.",
+    "split": "test2",
+    "repeats": 2,
+    "noninferiority_margin": 0.1,
+    "success_claim": "On test2 (40 new, harder cases, 2 repeats each, 7 policies), using a paired cluster bootstrap over cases (95% interval): (1) the lower bound of the adaptive minus fixed_full task-success difference is at least -0.10; (2) adaptive mean cost per request is below fixed_full; (3) adaptive mean latency is below fixed_full; (4) adaptive task-success is at least fixed_small's (point estimate); (5) adaptive mean latency is at most cascade_only's (point estimate). The result is reported whether or not it holds; test2 is not re-run to improve numbers. Confidence calibration (ECE and AUC) is reported on test2 without a pass/fail threshold."
+  }
 }
