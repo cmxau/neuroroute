@@ -9,8 +9,9 @@ export const StatusChip = ({ status, label }: { status: string; label?: string }
   const m = statusMeta(status);
   return <span className="chip status" style={{ color: m.color, borderColor: m.color }}><span aria-hidden>{m.icon}</span>{label ?? m.label}</span>;
 };
-export const ModeBadge = ({ mode }: { mode: string }) =>
-  mode === "real_provider" ? <span className="badge real">real providers</span> : <span className="badge warn">demo mock</span>;
+export const ModeBadge = ({ mode, readOnly }: { mode: string; readOnly?: boolean }) =>
+  readOnly ? <span className="badge real">recorded runs</span>
+    : mode === "real_provider" ? <span className="badge real">real providers</span> : <span className="badge warn">not configured</span>;
 
 export const Stat = ({ k, v, s }: { k: string; v: ReactNode; s?: ReactNode }) => (
   <div className="stat"><div className="k">{k}</div><div className="v">{v}</div>{s && <div className="s">{s}</div>}</div>
