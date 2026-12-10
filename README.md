@@ -3,6 +3,8 @@
 **Adaptive AI inference: estimate each request, plan a model/tool graph, execute it, check confidence, then escalate or stop.**
 Built for the SpectoV SNH'26 hackathon, AI track, problem SNH-AI-02.
 
+**Live read-only demo: https://neuroroute-t5n8.onrender.com** (recorded runs and benchmark results; free hosting, so the first load after idle can take up to a minute).
+
 Most AI pipelines run the same expensive chain for every request. NeuroRoute decides per request how much machinery it needs: a cheap model call for an easy question, retrieval for a lesson question, a calculator for arithmetic, and a stronger model plus a verifier only when the request is risky or confidence is low. Every decision is recorded and visible.
 
 ![Overview](docs/screenshots/overview.png)
@@ -83,7 +85,7 @@ cd ../frontend && npm install && npm run build
 
 Or with Docker (keys via environment, never baked in): `docker build -t neuroroute . && docker run --env-file backend/.env -p 8000:8000 neuroroute`.
 
-**Hosted read-only demo** (no API keys, spends nothing): serves the real recorded traces and benchmark results and refuses every write.
+**Hosted read-only demo** (`render.yaml`; no API keys, spends nothing): serves the real recorded traces and benchmark results and refuses every write.
 `docker run -p 8000:8000 -e NEUROROUTE_READ_ONLY=true -e NEUROROUTE_DB_PATH=/app/data/demo/traces.sqlite3 neuroroute`
 (`scripts/make_demo_db.py` rebuilds that trace file from `evals/results/raw.jsonl`).
 
