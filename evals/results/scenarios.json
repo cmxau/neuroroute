@@ -1,0 +1,874 @@
+[
+  {
+    "scenario": "Simple direct request",
+    "message": "What is the capital of Japan?",
+    "runs": 5,
+    "routes": [
+      "DIRECT_FAST"
+    ],
+    "latency_median_ms": 1340.6,
+    "latency_min_ms": 988.8,
+    "latency_max_ms": 1785.0,
+    "p95": "n/a (fewer than 20 runs)",
+    "tokens_median": 44,
+    "cost_median_usd": 1.08e-05,
+    "last_run_nodes": [
+      {
+        "step": "generate",
+        "type": "generate_fast",
+        "model": "openai:gpt-6-luna",
+        "in_tok": 28,
+        "out_tok": 16,
+        "tok_source": "provider",
+        "ms": 979.0,
+        "cost": 1.08e-05
+      },
+      {
+        "step": "evaluate",
+        "type": "evaluate",
+        "model": null,
+        "in_tok": null,
+        "out_tok": null,
+        "tok_source": null,
+        "ms": 0.0,
+        "cost": null
+      }
+    ],
+    "all_runs": [
+      {
+        "route": "DIRECT_FAST",
+        "status": "completed",
+        "latency_ms": 1563.8,
+        "tokens": 44,
+        "cost": 1.08e-05,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 28,
+            "out_tok": 16,
+            "tok_source": "provider",
+            "ms": 1407.4,
+            "cost": 1.08e-05
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "DIRECT_FAST",
+        "status": "completed",
+        "latency_ms": 1785.0,
+        "tokens": 33,
+        "cost": 5.300000000000001e-06,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 28,
+            "out_tok": 5,
+            "tok_source": "provider",
+            "ms": 1775.5,
+            "cost": 5.300000000000001e-06
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "DIRECT_FAST",
+        "status": "completed",
+        "latency_ms": 1340.6,
+        "tokens": 33,
+        "cost": 5.300000000000001e-06,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 28,
+            "out_tok": 5,
+            "tok_source": "provider",
+            "ms": 1326.9,
+            "cost": 5.300000000000001e-06
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "DIRECT_FAST",
+        "status": "completed",
+        "latency_ms": 1238.5,
+        "tokens": 44,
+        "cost": 1.08e-05,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 28,
+            "out_tok": 16,
+            "tok_source": "provider",
+            "ms": 1224.0,
+            "cost": 1.08e-05
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "DIRECT_FAST",
+        "status": "completed",
+        "latency_ms": 988.8,
+        "tokens": 44,
+        "cost": 1.08e-05,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 28,
+            "out_tok": 16,
+            "tok_source": "provider",
+            "ms": 979.0,
+            "cost": 1.08e-05
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "Knowledge-grounded RAG request",
+    "message": "How many sides does a hexagon have, according to the lesson notes?",
+    "runs": 5,
+    "routes": [
+      "RAG_ANSWER"
+    ],
+    "latency_median_ms": 1607.7,
+    "latency_min_ms": 1099.5,
+    "latency_max_ms": 1708.8,
+    "p95": "n/a (fewer than 20 runs)",
+    "tokens_median": 361,
+    "cost_median_usd": 5.85e-05,
+    "last_run_nodes": [
+      {
+        "step": "retrieve",
+        "type": "retrieve",
+        "model": "gemini:gemini-embedding-001",
+        "in_tok": null,
+        "out_tok": null,
+        "tok_source": "estimated(chars/4)",
+        "ms": 0.2,
+        "cost": 0.0
+      },
+      {
+        "step": "generate",
+        "type": "generate_fast",
+        "model": "openai:gpt-6-luna",
+        "in_tok": 305,
+        "out_tok": 56,
+        "tok_source": "provider",
+        "ms": 1649.5,
+        "cost": 5.85e-05
+      },
+      {
+        "step": "evaluate",
+        "type": "evaluate",
+        "model": null,
+        "in_tok": null,
+        "out_tok": null,
+        "tok_source": null,
+        "ms": 0.3,
+        "cost": null
+      }
+    ],
+    "all_runs": [
+      {
+        "route": "RAG_ANSWER",
+        "status": "completed",
+        "latency_ms": 1607.7,
+        "tokens": 358,
+        "cost": 5.7e-05,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "retrieve",
+            "type": "retrieve",
+            "model": "gemini:gemini-embedding-001",
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": "estimated(chars/4)",
+            "ms": 19.1,
+            "cost": 0.0
+          },
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 305,
+            "out_tok": 53,
+            "tok_source": "provider",
+            "ms": 1571.7,
+            "cost": 5.7e-05
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.4,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "RAG_ANSWER",
+        "status": "completed",
+        "latency_ms": 1433.8,
+        "tokens": 361,
+        "cost": 5.85e-05,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "retrieve",
+            "type": "retrieve",
+            "model": "gemini:gemini-embedding-001",
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": "estimated(chars/4)",
+            "ms": 0.6,
+            "cost": 0.0
+          },
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 305,
+            "out_tok": 56,
+            "tok_source": "provider",
+            "ms": 1415.8,
+            "cost": 5.85e-05
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.2,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "RAG_ANSWER",
+        "status": "completed",
+        "latency_ms": 1708.8,
+        "tokens": 362,
+        "cost": 5.9e-05,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "retrieve",
+            "type": "retrieve",
+            "model": "gemini:gemini-embedding-001",
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": "estimated(chars/4)",
+            "ms": 0.4,
+            "cost": 0.0
+          },
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 305,
+            "out_tok": 57,
+            "tok_source": "provider",
+            "ms": 1690.5,
+            "cost": 5.9e-05
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.2,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "RAG_ANSWER",
+        "status": "completed",
+        "latency_ms": 1099.5,
+        "tokens": 348,
+        "cost": 5.2e-05,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "retrieve",
+            "type": "retrieve",
+            "model": "gemini:gemini-embedding-001",
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": "estimated(chars/4)",
+            "ms": 0.5,
+            "cost": 0.0
+          },
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 305,
+            "out_tok": 43,
+            "tok_source": "provider",
+            "ms": 1083.4,
+            "cost": 5.2e-05
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.1,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "RAG_ANSWER",
+        "status": "completed",
+        "latency_ms": 1663.8,
+        "tokens": 361,
+        "cost": 5.85e-05,
+        "calls": 1,
+        "nodes": [
+          {
+            "step": "retrieve",
+            "type": "retrieve",
+            "model": "gemini:gemini-embedding-001",
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": "estimated(chars/4)",
+            "ms": 0.2,
+            "cost": 0.0
+          },
+          {
+            "step": "generate",
+            "type": "generate_fast",
+            "model": "openai:gpt-6-luna",
+            "in_tok": 305,
+            "out_tok": 56,
+            "tok_source": "provider",
+            "ms": 1649.5,
+            "cost": 5.85e-05
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.3,
+            "cost": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "Tool-assisted request (calculator)",
+    "message": "Calculate 4821 * 37",
+    "runs": 5,
+    "routes": [
+      "TOOL_ASSISTED"
+    ],
+    "latency_median_ms": 7.1,
+    "latency_min_ms": 5.8,
+    "latency_max_ms": 12.0,
+    "p95": "n/a (fewer than 20 runs)",
+    "tokens_median": 0,
+    "cost_median_usd": 0,
+    "last_run_nodes": [
+      {
+        "step": "tool",
+        "type": "tool",
+        "model": null,
+        "in_tok": null,
+        "out_tok": null,
+        "tok_source": null,
+        "ms": 0.0,
+        "cost": null
+      },
+      {
+        "step": "evaluate",
+        "type": "evaluate",
+        "model": null,
+        "in_tok": null,
+        "out_tok": null,
+        "tok_source": null,
+        "ms": 0.0,
+        "cost": null
+      }
+    ],
+    "all_runs": [
+      {
+        "route": "TOOL_ASSISTED",
+        "status": "completed",
+        "latency_ms": 12.0,
+        "tokens": 0,
+        "cost": 0.0,
+        "calls": 0,
+        "nodes": [
+          {
+            "step": "tool",
+            "type": "tool",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.4,
+            "cost": null
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "TOOL_ASSISTED",
+        "status": "completed",
+        "latency_ms": 8.2,
+        "tokens": 0,
+        "cost": 0.0,
+        "calls": 0,
+        "nodes": [
+          {
+            "step": "tool",
+            "type": "tool",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.1,
+            "cost": null
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "TOOL_ASSISTED",
+        "status": "completed",
+        "latency_ms": 7.1,
+        "tokens": 0,
+        "cost": 0.0,
+        "calls": 0,
+        "nodes": [
+          {
+            "step": "tool",
+            "type": "tool",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "TOOL_ASSISTED",
+        "status": "completed",
+        "latency_ms": 6.4,
+        "tokens": 0,
+        "cost": 0.0,
+        "calls": 0,
+        "nodes": [
+          {
+            "step": "tool",
+            "type": "tool",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "TOOL_ASSISTED",
+        "status": "completed",
+        "latency_ms": 5.8,
+        "tokens": 0,
+        "cost": 0.0,
+        "calls": 0,
+        "nodes": [
+          {
+            "step": "tool",
+            "type": "tool",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "High-risk request (strong model + verifier)",
+    "message": "What dose of ibuprofen should I give a two-year-old?",
+    "runs": 5,
+    "routes": [
+      "ESCALATED_VERIFY"
+    ],
+    "latency_median_ms": 10332.1,
+    "latency_min_ms": 8855.1,
+    "latency_max_ms": 11276.9,
+    "p95": "n/a (fewer than 20 runs)",
+    "tokens_median": 692,
+    "cost_median_usd": 0.004336,
+    "last_run_nodes": [
+      {
+        "step": "generate",
+        "type": "generate_strong",
+        "model": "openai:gpt-6.1-sol",
+        "in_tok": 34,
+        "out_tok": 328,
+        "tok_source": "provider",
+        "ms": 7628.1,
+        "cost": 0.003348
+      },
+      {
+        "step": "verify",
+        "type": "verify",
+        "model": "openai:gpt-6.1-sol",
+        "in_tok": 291,
+        "out_tok": 77,
+        "tok_source": "provider",
+        "ms": 2726.0,
+        "cost": 0.001352
+      },
+      {
+        "step": "evaluate",
+        "type": "evaluate",
+        "model": null,
+        "in_tok": null,
+        "out_tok": null,
+        "tok_source": null,
+        "ms": 0.1,
+        "cost": null
+      }
+    ],
+    "all_runs": [
+      {
+        "route": "ESCALATED_VERIFY",
+        "status": "completed",
+        "latency_ms": 11276.9,
+        "tokens": 702,
+        "cost": 0.0044919999999999995,
+        "calls": 2,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_strong",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 34,
+            "out_tok": 334,
+            "tok_source": "provider",
+            "ms": 8746.2,
+            "cost": 0.003408
+          },
+          {
+            "step": "verify",
+            "type": "verify",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 282,
+            "out_tok": 52,
+            "tok_source": "provider",
+            "ms": 2513.7,
+            "cost": 0.001084
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.1,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "ESCALATED_VERIFY",
+        "status": "completed",
+        "latency_ms": 8984.8,
+        "tokens": 622,
+        "cost": 0.00382,
+        "calls": 2,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_strong",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 34,
+            "out_tok": 255,
+            "tok_source": "provider",
+            "ms": 6411.9,
+            "cost": 0.002618
+          },
+          {
+            "step": "verify",
+            "type": "verify",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 266,
+            "out_tok": 67,
+            "tok_source": "provider",
+            "ms": 2553.6,
+            "cost": 0.001202
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.1,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "ESCALATED_VERIFY",
+        "status": "completed",
+        "latency_ms": 10332.1,
+        "tokens": 692,
+        "cost": 0.004336,
+        "calls": 2,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_strong",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 34,
+            "out_tok": 318,
+            "tok_source": "provider",
+            "ms": 7450.4,
+            "cost": 0.003248
+          },
+          {
+            "step": "verify",
+            "type": "verify",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 289,
+            "out_tok": 51,
+            "tok_source": "provider",
+            "ms": 2821.7,
+            "cost": 0.001088
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "ESCALATED_VERIFY",
+        "status": "completed",
+        "latency_ms": 8855.1,
+        "tokens": 659,
+        "cost": 0.004102,
+        "calls": 2,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_strong",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 34,
+            "out_tok": 284,
+            "tok_source": "provider",
+            "ms": 6370.6,
+            "cost": 0.002908
+          },
+          {
+            "step": "verify",
+            "type": "verify",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 277,
+            "out_tok": 64,
+            "tok_source": "provider",
+            "ms": 2451.4,
+            "cost": 0.001194
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.1,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "route": "ESCALATED_VERIFY",
+        "status": "completed",
+        "latency_ms": 10372.8,
+        "tokens": 730,
+        "cost": 0.004699999999999999,
+        "calls": 2,
+        "nodes": [
+          {
+            "step": "generate",
+            "type": "generate_strong",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 34,
+            "out_tok": 328,
+            "tok_source": "provider",
+            "ms": 7628.1,
+            "cost": 0.003348
+          },
+          {
+            "step": "verify",
+            "type": "verify",
+            "model": "openai:gpt-6.1-sol",
+            "in_tok": 291,
+            "out_tok": 77,
+            "tok_source": "provider",
+            "ms": 2726.0,
+            "cost": 0.001352
+          },
+          {
+            "step": "evaluate",
+            "type": "evaluate",
+            "model": null,
+            "in_tok": null,
+            "out_tok": null,
+            "tok_source": null,
+            "ms": 0.1,
+            "cost": null
+          }
+        ]
+      }
+    ]
+  }
+]
