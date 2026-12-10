@@ -1,0 +1,6 @@
+{
+  "dataset_version": "v1",
+  "tolerance": 0.05,
+  "registered_on": "2026-12-06",
+  "success_claim": "On the held-out test split: adaptive task-success is within `tolerance` (absolute) of fixed_full while using less mean cost and mean latency; adaptive task-success is above fixed_small; and adaptive mean latency is no worse than cascade_only at comparable success. Registered before any test-split run; do not change after."
+}
