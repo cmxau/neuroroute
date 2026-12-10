@@ -42,9 +42,9 @@ export default function App() {
         </nav>
         <div className="side-foot">
           {error ? <span style={{ color: "var(--critical)" }}>✕ API unreachable</span> : h ? (<>
-            <div className="row spread"><span>Mode</span><ModeBadge mode={h.mode} /></div>
-            <div><div className="row spread"><span>Spend</span><span className="tnum">${h.spend.spent_usd.toFixed(3)} / ${h.spend.cap_usd.toFixed(2)}</span></div>
-              <div style={{ marginTop: 6 }}><Meter value={ratio} label="Spend against cap" color={ratio > 0.8 ? "var(--warning)" : "var(--accent)"} /></div></div>
+            <div className="row spread"><span>Mode</span><ModeBadge mode={h.mode} readOnly={h.read_only} /></div>
+            {!h.read_only && <div><div className="row spread"><span>Spend</span><span className="tnum">${h.spend.spent_usd.toFixed(3)} / ${h.spend.cap_usd.toFixed(2)}</span></div>
+              <div style={{ marginTop: 6 }}><Meter value={ratio} label="Spend against cap" color={ratio > 0.8 ? "var(--warning)" : "var(--accent)"} /></div></div>}
           </>) : <span className="faint">connecting…</span>}
         </div>
       </aside>

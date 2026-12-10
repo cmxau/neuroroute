@@ -33,7 +33,7 @@ export default function Settings() {
       </section>
 
       <section className="card" style={{ marginBottom: 14 }}>
-        <header><h2>Models</h2><ModeBadge mode={s.mode} /></header>
+        <header><h2>Models</h2><ModeBadge mode={s.mode} readOnly={s.read_only} /></header>
         <div className="scroll-x"><table className="tbl">
           <thead><tr><th>Role</th><th>Provider</th><th>Model</th><th>Credentials</th><th className="num">In / 1M tok</th><th className="num">Out / 1M tok</th></tr></thead>
           <tbody>{s.models.map((m) => (
