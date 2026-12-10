@@ -6,6 +6,8 @@ services:
     plan: free
     healthCheckPath: /health
     envVars:
+      - key: PORT
+        value: "8000"
       - key: NEUROROUTE_READ_ONLY
         value: "true"
       - key: NEUROROUTE_DB_PATH
